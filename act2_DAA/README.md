@@ -2,9 +2,6 @@
 
 Repositorio de la Actividad 2 de Diseño Avanzado de Algoritmos.
 
-- **Enlace del repositorio:** `[COMPLETAR CON URL DE GITHUB / GITLAB]`
-- **Fecha de entrega:** `[COMPLETAR FECHA DE ENTREGA]`
-
 ## Estructura del proyecto
 
 - `common/`: geometría 2D, grafo de visibilidad con Dijkstra, evaluación con recargas y dominancia de Pareto.
@@ -18,5 +15,6 @@ Repositorio de la Actividad 2 de Diseño Avanzado de Algoritmos.
 
 ```bash
 make generate
+make test
 make benchmark
 make run INPUT=data/instance_N10.json
